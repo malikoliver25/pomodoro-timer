@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Focus | Premium Pomodoro Timer</title>
+  <meta name="description" content="A beautiful, interactive Pomodoro timer to boost your productivity with elegant glassmorphism design.">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- SVG Gradient Definition -->
+  <svg style="width:0;height:0;position:absolute;" aria-hidden="true" focusable="false">
+    <defs>
+      <linearGradient id="progress-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#8b5cf6" />
+        <stop offset="100%" stop-color="#ec4899" />
+      </linearGradient>
+    </defs>
+  </svg>
+
+  <main class="app-container" id="app-container">
+    <header>
+      <h1 id="app-title">Focus</h1>
+    </header>
+    
+    <div class="timer-container">
+      <svg class="progress-ring" width="300" height="300">
+        <!-- Background track ring -->
+        <circle class="progress-ring-bg" stroke-width="8" fill="transparent" r="135" cx="150" cy="150" />
+        <!-- Foreground progress ring -->
+        <circle class="progress-ring-circle" stroke-width="12" fill="transparent" r="135" cx="150" cy="150" />
+      </svg>
+      <div class="time-display" id="time-display">25:00</div>
+    </div>
+
+    <div class="settings-container">
+      <input type="number" id="time-input" class="time-input" value="25" min="1" max="999">
+      <label for="time-input" class="time-label">minutes</label>
+    </div>
+
+    <div class="controls">
+      <button id="start-btn" class="btn primary-btn">Start</button>
+      <button id="pause-btn" class="btn secondary-btn" disabled>Pause</button>
+      <button id="reset-btn" class="btn text-btn">Reset</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
